@@ -1,5 +1,15 @@
 # <p align=center>Video Depth Estimation Rankings<br />and Stereo Video Conversion Rankings</p>
 
+**Update: 29 December 2026**
+
+Yesterday the first video depth estimation model based on MiniMax H3 was released: [**H3Depth**](https://github.com/Rowan3D/H3Depth). At present, this is the best video depth estimation model, not only because it uses the best backbone in the form of MiniMax H3, but also because it was trained using synthetic datasets that offer the widest range of practical applications, which have so far been overlooked by other researchers. These include, amongst others, datasets featuring detailed human faces - [SynthHuman](https://microsoft.github.io/DAViD/), human poses - [SDG-SynHuman](https://huggingface.co/datasets/nvidia/PhysicalAI-WorldModel-Synthetic-Digital-Human-Scenes), datasets with varying zoom and focus - [InFlux++](https://influx.cs.princeton.edu/), as well as datasets containing fire, sparks, smoke, fine particles, opening credits and subtitles. All of this has been missing from existing video depth estimation models, and I hope that by 2027 it will become standard practice during training.
+
+Therefore, from 2027 onwards, I will be compiling rankings that will include comparisons with [**H3Depth**](https://github.com/Rowan3D/H3Depth) or with an even better model, if it proves to be superior to [**H3Depth**](https://github.com/Rowan3D/H3Depth). For all GitHub repositories appearing in 2027 that relate to video depth estimation models, where developers do not compare their work with [**H3Depth**](https://github.com/Rowan3D/H3Depth) or with an even better model if it proves to be superior to [**H3Depth**](https://github.com/Rowan3D/H3Depth), I will post a issue requesting such a comparison.
+
+Until a ranking that includes [**H3Depth**](https://github.com/Rowan3D/H3Depth) is available, all video depth estimation models worth comparing will be added to the column headers of the table: [Awesome Synthetic RGB-D Video Datasets for Training and Testing HD Video Depth Estimation Models](#awesome-synthetic-rgb-d-video-datasets-for-training-and-testing-hd-video-depth-estimation-models)
+
+The above information will remain visible until at least 31 January 2027.
+
 ## <p align=center>Table of Contents</p>
 
 ### Introduction
